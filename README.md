@@ -14,6 +14,10 @@ npm run dev
 
 `npm run build` type-checks and builds the static site to `dist/`. Run `npm run preview` to serve that build locally. There’s no backend, account, or API key.
 
+## Deploy to GitHub Pages
+
+In the repository’s **Settings → Pages**, set the source to **GitHub Actions**. The deployment workflow builds and publishes `dist/` on pushes to `main`. Production builds use the `/holiday-glitch/` base path, so the app is served at [violinapopova.github.io/holiday-glitch/](https://violinapopova.github.io/holiday-glitch/).
+
 ## How to play
 
 1. Select **Start repair** and watch the bulbs flash. The first pattern has three flashes. The same bulb can flash twice in a row.
