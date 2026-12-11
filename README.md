@@ -1,4 +1,5 @@
 # Holiday Glitch: Repair the Lights
+<img width="1508" height="747" alt="Screenshot 2026-12-11 at 12 50 37" src="https://github.com/user-attachments/assets/764a1256-ceb0-450c-b1e6-0f9c228fc49a" />
 
 A Frontend Queens holiday challenge built with TypeScript, Effect UI, and Effect. The North Pole workshop has gone dark. Remember its light patterns to bring all five circuits back online.
 
